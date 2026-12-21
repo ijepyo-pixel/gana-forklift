@@ -532,6 +532,18 @@ a.pc-inquiry:hover{color:var(--amber-dark)}
 .surcharge-list dt{flex:none;min-width:34px;font-weight:800;color:var(--amber-dark)}
 .surcharge-list dd{color:#7C4A12}
 .note-box .small{margin-top:12px;font-size:13.2px;color:#9A5B14;font-weight:600}
+.reserve-note{
+  margin-top:16px;display:flex;align-items:flex-start;gap:14px;
+  background:#fff;border:1px solid #FDE68A;border-left:5px solid var(--amber);
+  border-radius:16px;padding:18px 20px;box-shadow:0 6px 18px rgba(245,158,11,.08);
+}
+.reserve-note .rn-ico{
+  flex:none;width:40px;height:40px;border-radius:12px;
+  background:var(--amber-soft);color:var(--amber-dark);display:grid;place-items:center;
+}
+.reserve-note p{font-size:15.5px;line-height:1.68;color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.reserve-note p strong{font-weight:800;color:var(--amber-dark)}
+.reserve-note .rn-fine{display:block;margin-top:2px;font-size:13.4px;font-weight:500;color:var(--muted-2)}
 @media (max-width:860px){
   .price-grid{grid-template-columns:repeat(4,1fr);gap:10px}
   .price-notes{grid-template-columns:1fr}
@@ -547,6 +559,11 @@ a.pc-inquiry:hover{color:var(--amber-dark)}
   .price-cta .btn{width:100%;font-size:15px}
   .note-box{padding:20px 18px 18px}
   .surcharge-list{grid-template-columns:1fr;gap:6px}
+  .reserve-note{padding:16px 16px 15px;gap:11px}
+  .reserve-note .rn-ico{width:34px;height:34px;border-radius:10px}
+  .reserve-note .rn-ico svg{width:17px;height:17px}
+  .reserve-note p{font-size:14.8px;line-height:1.64}
+  .reserve-note .rn-fine{font-size:12.8px}
 }
 
 /* ---------- Area ---------- */
@@ -1041,6 +1058,13 @@ dialog.lightbox::backdrop{background:rgba(6,9,14,.92)}
           </dl>
           <p class="small">조출 · 야간 · 주말 오후 · 휴일 할증은 작업 조건에 따라 별도 협의</p>
         </div>
+      </div>
+
+      <div class="reserve-note" role="note" aria-label="조출·야간·휴일 예약 안내">
+        <span class="rn-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </span>
+        <p>지게차는 밤에도 안 잡니다만… 기사는 가끔 눈 좀 붙입니다 ^^<br>조출·야간·휴일 작업은 미리 예약해 주시면 <strong>총알같이 출동</strong>합니다!<span class="rn-fine">(기사 커피값·야식값 겸 시간외 할증은 별도입니다)</span></p>
       </div>
     </div>
   </section>
