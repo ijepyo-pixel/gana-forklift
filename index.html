@@ -58,6 +58,13 @@
       "contactType": "사무실",
       "areaServed": "KR",
       "availableLanguage": "ko"
+    },
+    {
+      "@type": "ContactPoint",
+      "url": "https://pf.kakao.com/_btMNG",
+      "contactType": "카카오톡 채널 상담",
+      "areaServed": "KR",
+      "availableLanguage": "ko"
     }
   ],
   "priceRange": "₩",
@@ -97,7 +104,8 @@
   "sameAs": [
     "https://www.google.com/maps/place/?cid=16167455006186444932",
     "https://place.map.kakao.com/1637273",
-    "https://blog.naver.com/oiyong"
+    "https://blog.naver.com/oiyong",
+    "https://pf.kakao.com/_btMNG"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -189,6 +197,8 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
 .btn-amber:hover{background:var(--amber-bright)}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-kakao{background:#FEE500;color:#191600;box-shadow:0 10px 24px rgba(254,229,0,.30)}
+.btn-kakao:hover{background:#FFEE4D}
 .btn-dark-outline{background:transparent;color:var(--ink);border-color:#CBD5E1}
 .btn-dark-outline:hover{border-color:var(--ink);background:#F1F5F9}
 
@@ -290,6 +300,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   .hero-cta .btn{width:100%}
   .hero-cta .btn-amber{min-height:56px;padding:14px 20px;font-size:1.05rem}
   .hero-cta .btn-ghost{min-height:50px;padding:12px 20px}
+  .hero-cta .btn-kakao{min-height:50px;padding:12px 20px}
   .hero-note{margin-top:14px;font-size:12.5px;line-height:1.55;text-shadow:none}
   .hero-note + .hero-note{margin-top:5px}
 }
@@ -615,6 +626,15 @@ a.pc-inquiry:hover{color:var(--amber-dark)}
 .cc-list a:hover{color:var(--amber-dark)}
 .cc-list .cc-plain{font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink)}
 .cc-list .cc-mail{font-weight:700;word-break:break-all;overflow-wrap:anywhere}
+.cc-list .cc-kakao{color:#3B2F00;overflow-wrap:anywhere}
+.kakao-card{display:flex;align-items:center;gap:13px;background:#FEE500;color:#191600;border-radius:16px;padding:15px 16px;text-decoration:none;box-shadow:0 8px 22px rgba(254,229,0,.30);transition:background-color .15s ease,transform .15s ease}
+.kakao-card:hover{background:#FFEE4D}
+.kakao-card:active{transform:translateY(1px)}
+.kakao-card .kc-ico{flex:none;width:42px;height:42px;border-radius:12px;background:#191600;color:#FEE500;display:grid;place-items:center}
+.kakao-card .kc-text{flex:1;min-width:0}
+.kakao-card strong{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+.kakao-card small{display:block;font-size:12.6px;font-weight:700;color:#4A3F00;margin-top:1px;overflow-wrap:anywhere}
+.kakao-card .kc-go{flex:none;font-size:18px;font-weight:800;color:#4A3F00}
 @media (max-width:860px){
   .area-grid{grid-template-columns:1fr}
   .area-side{order:2}
@@ -873,6 +893,10 @@ dialog.lightbox::backdrop{background:rgba(6,9,14,.92)}
             <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             문자로 사진 보내기
           </a>
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_btMNG" target="_blank" rel="noopener" aria-label="가나지게차 카카오톡 채널 상담 (새 창)">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            카카오톡 채널 상담
+          </a>
         </div>
         <p class="hero-note">24시간 연중무휴 · 전화·문자 상담 · 3.3톤·7톤 직접 보유 / 3~10톤·3단·장발 배차</p>
         <p class="hero-note hero-note-sms">현장 사진·위치를 문자로 보내 주시면 빠르게 견적 드립니다.</p>
@@ -1117,8 +1141,19 @@ dialog.lightbox::backdrop{background:rgba(6,9,14,.92)}
               <li><span class="cc-k">사무실</span><a href="tel:0313533988">031-353-3988</a></li>
               <li><span class="cc-k">팩스</span><span class="cc-plain">031-353-7207</span></li>
               <li><span class="cc-k">이메일</span><a class="cc-mail" href="mailto:ijepyo@gmail.com">ijepyo@gmail.com</a></li>
+              <li><span class="cc-k">카카오톡</span><a class="cc-kakao" href="https://pf.kakao.com/_btMNG" target="_blank" rel="noopener" aria-label="가나지게차 카카오톡 채널 상담 (새 창)">카카오톡 채널 상담 · pf.kakao.com/_btMNG</a></li>
             </ul>
           </div>
+          <a class="kakao-card" href="https://pf.kakao.com/_btMNG" target="_blank" rel="noopener" aria-label="가나지게차 카카오톡 채널 상담 (새 창)">
+            <span class="kc-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </span>
+            <span class="kc-text">
+              <strong>카카오톡 채널 상담</strong>
+              <small>pf.kakao.com/_btMNG · 1:1 채팅으로 사진·위치 보내기</small>
+            </span>
+            <span class="kc-go" aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </div>
@@ -1302,6 +1337,7 @@ dialog.lightbox::backdrop{background:rgba(6,9,14,.92)}
       <li>팩스 031-353-7207</li>
       <li>이메일 <a href="mailto:ijepyo@gmail.com">ijepyo@gmail.com</a></li>
       <li>네이버 블로그 <a href="https://blog.naver.com/oiyong" target="_blank" rel="noopener" aria-label="가나지게차 네이버 블로그 (새 창)">blog.naver.com/oiyong</a></li>
+      <li>카카오톡 채널 <a href="https://pf.kakao.com/_btMNG" target="_blank" rel="noopener" aria-label="가나지게차 카카오톡 채널 상담 (새 창)">pf.kakao.com/_btMNG</a></li>
     </ul>
     <p class="footer-copy">© 2026 가나지게차 · 24시간 연중무휴 상담</p>
   </div>
