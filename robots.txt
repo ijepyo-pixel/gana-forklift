@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ijepyo-pixel.github.io/gana-forklift/sitemap.xml
